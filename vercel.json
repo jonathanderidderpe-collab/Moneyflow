@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/mf-push-test.js": {
+      "maxDuration": 30
+    }
+  }
+}

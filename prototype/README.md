@@ -1,0 +1,2 @@
+# Moneyflow notification lab
+Isolated from production onboarding. Uses simulated transactions stored on the device. No real bank data, backend credentials, or emails. Local notification permission and review test only. A remote Web Push sender, authenticated subscription storage, VAPID keys, background delivery and device tests remain required. iOS requires a home-screen web app on a supported OS. Notification action availability varies; tapping opens the relevant inbox item. No financial amounts in remote push payloads by default.
